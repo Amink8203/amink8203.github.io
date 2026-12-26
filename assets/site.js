@@ -1,6 +1,6 @@
 "use strict";
 
-// Light/dark theme toggle (light by default; the choice is remembered when storage is available).
+// Light/dark theme toggle (dark by default; the choice is remembered when storage is available).
 const themeToggle = document.querySelector(".theme-toggle");
 if (themeToggle) {
   const update = () => {
